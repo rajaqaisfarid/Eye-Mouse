@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+data_module/raw_clips/
+data_module/models/*.task

@@ -1,0 +1,12 @@
+person_id,session_condition,label,clips,frames,face_rate
+P1,noglasses_bright,dot_1,1,40,1.0
+P1,noglasses_bright,dot_2,1,52,1.0
+P1,noglasses_bright,dot_3,1,53,1.0
+P1,noglasses_bright,dot_4,1,55,1.0
+P1,noglasses_bright,dot_5,1,52,1.0
+P1,noglasses_bright,dot_6,1,58,1.0
+P1,noglasses_bright,dot_7,1,58,1.0
+P1,noglasses_bright,dot_8,1,60,1.0
+P1,noglasses_bright,dot_9,1,55,1.0
+P1,noglasses_bright,held_blink,5,123,1.0
+P1,noglasses_bright,normal_blink,6,126,0.9682539682539683
