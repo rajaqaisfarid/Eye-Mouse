@@ -1,4 +1,11 @@
 person_id,session_condition,label,clip_id,start_frame,end_frame,duration_s
+P1,glasses_bright,held_blink,P1_held_blink_glasses_bright_1798457079643,0,0,0.0
+P1,glasses_bright,held_blink,P1_held_blink_glasses_bright_1798457119403,14,14,0.0
+P1,glasses_bright,held_blink,P1_held_blink_glasses_bright_1798457119403,19,19,0.0
+P1,glasses_bright,held_blink,P1_held_blink_glasses_bright_1798457119403,21,21,0.0
+P1,glasses_bright,held_blink,P1_held_blink_glasses_bright_1798457139702,0,3,0.111
+P1,glasses_bright,held_blink,P1_held_blink_glasses_bright_1798457159737,0,0,0.0
+P1,glasses_bright,held_blink,P1_held_blink_glasses_bright_1798457219878,6,6,0.0
 P1,noglasses_bright,held_blink,P1_held_blink_noglasses_bright_1798364613820,7,24,0.588
 P1,noglasses_bright,held_blink,P1_held_blink_noglasses_bright_1798364627176,0,24,0.874
 P1,noglasses_bright,held_blink,P1_held_blink_noglasses_bright_1798364640122,5,25,0.684
@@ -88,6 +95,10 @@ P1,noglasses_low,held_blink,P1_held_blink_noglasses_low_1798390103229,4,20,0.527
 P1,noglasses_low,held_blink,P1_held_blink_noglasses_low_1798390112510,10,20,0.328
 P1,noglasses_low,held_blink,P1_held_blink_noglasses_low_1798390121808,10,20,0.34
 P1,noglasses_low,held_blink,P1_held_blink_noglasses_low_1798390131117,0,20,0.726
+P1,glasses_bright,normal_blink,P1_normal_blink_glasses_bright_1798456586600,6,7,0.033
+P1,glasses_bright,normal_blink,P1_normal_blink_glasses_bright_1798456586600,9,12,0.099
+P1,glasses_bright,normal_blink,P1_normal_blink_glasses_bright_1798456586600,14,14,0.0
+P1,glasses_bright,normal_blink,P1_normal_blink_glasses_bright_1798456631936,15,15,0.0
 P1,noglasses_bright,normal_blink,P1_normal_blink_noglasses_bright_1798364555136,8,9,0.049
 P1,noglasses_bright,normal_blink,P1_normal_blink_noglasses_bright_1798364569484,5,8,0.108
 P1,noglasses_bright,normal_blink,P1_normal_blink_noglasses_bright_1798364582881,11,15,0.134

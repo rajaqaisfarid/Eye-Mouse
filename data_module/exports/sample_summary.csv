@@ -1,4 +1,16 @@
 person_id,session_condition,label,clips,frames,face_rate
+P1,glasses_bright,dot_1,10,515,1.0
+P1,glasses_bright,dot_2,10,610,1.0
+P1,glasses_bright,dot_3,10,608,1.0
+P1,glasses_bright,dot_4,10,611,1.0
+P1,glasses_bright,dot_5,10,609,1.0
+P1,glasses_bright,dot_6,10,610,1.0
+P1,glasses_bright,dot_7,10,609,1.0
+P1,glasses_bright,dot_8,10,611,1.0
+P1,glasses_bright,dot_9,10,609,1.0
+P1,glasses_bright,held_blink,40,930,1.0
+P1,glasses_bright,normal_blink,40,602,1.0
+P1,glasses_bright,normal_work,1,8899,0.9991010225868076
 P1,noglasses_bright,dot_1,11,456,1.0
 P1,noglasses_bright,dot_2,11,589,1.0
 P1,noglasses_bright,dot_3,11,581,1.0
