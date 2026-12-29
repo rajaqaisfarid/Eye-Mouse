@@ -5,3 +5,5 @@ data_module/raw_clips/
 data_module/models/*.task
 data_module/exports/landmarks.csv
 *.joblib
+*.pre_audit.csv
+Group05_U1.zip
