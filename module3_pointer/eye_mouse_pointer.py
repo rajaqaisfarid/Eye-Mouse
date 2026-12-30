@@ -1,3 +1,4 @@
+# AI assisted, Claude, 31 Dec 2026
 import argparse
 import time
 from collections import deque
@@ -97,6 +98,8 @@ def round_error_cm(models, clips, usual):
         fx, fy = predict(models, features - usual)
         errors.append(np.sqrt(((true_x - fx) * screen_width_cm) ** 2 + ((true_y - fy) * screen_height_cm) ** 2))
     return float(np.mean(errors))
+def eyes_closed(features):
+    return (features[2] + features[5]) / 2 < closed_limit
 def play_click_sound():
     winsound.Beep(1000, 120)
 base_options = mp_python.BaseOptions(model_asset_path=args.model)
@@ -128,7 +131,7 @@ while True:
     frame_count += 1
     text = "tracking"
     if features is not None:
-        closed = (features[2] + features[5]) / 2 < closed_limit
+        closed = eyes_closed(features)
         if not closed:
             if closed_since is not None:
                 closed_since = None
