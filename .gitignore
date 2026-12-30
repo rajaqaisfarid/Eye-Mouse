@@ -7,3 +7,4 @@ data_module/exports/landmarks.csv
 *.joblib
 *.pre_audit.csv
 Group05_U1.zip
+face_landmarker.task
