@@ -38,6 +38,7 @@ def prepare(window):
 print("Frames used:", len(data), "Clips:", data["clip_id"].nunique())
 print("Model | window 1 | window 5 | window 15 | window 30")
 for name in ["Linear Regression", "Random Forest"]:
+<<<<<<< HEAD
     line = name
     for window in [1, 5, 15, 30]:
         table = prepare(window)
@@ -52,3 +53,17 @@ for name in ["Linear Regression", "Random Forest"]:
             errors.append(error_in_cm(test["true_x"].values, test["true_y"].values, px, py).mean())
         line = line + " | " + str(round(np.mean(errors), 2))
     print(line)
+=======
+    raw, five, fifteen = [], [], []
+    for person in sorted(data["person_id"].unique()):
+        test = data[data["person_id"] == person]
+        train = data[data["person_id"] != person].iloc[::5]
+        model_x = make_model(name).fit(train[feature_columns], train["true_x"])
+        model_y = make_model(name).fit(train[feature_columns], train["true_y"])
+        px = model_x.predict(test[feature_columns])
+        py = model_y.predict(test[feature_columns])
+        raw.append(error_in_cm(test["true_x"].values, test["true_y"].values, px, py).mean())
+        five.append(error_in_cm(test["true_x"].values, test["true_y"].values, smooth(test, px, 5), smooth(test, py, 5)).mean())
+        fifteen.append(error_in_cm(test["true_x"].values, test["true_y"].values, smooth(test, px, 15), smooth(test, py, 15)).mean())
+    print(name, "|", round(np.mean(raw), 2), "|", round(np.mean(five), 2), "|", round(np.mean(fifteen), 2))
+>>>>>>> 3354e0649e38e00f7ecddaa1a1a8b578ed56a5a5
