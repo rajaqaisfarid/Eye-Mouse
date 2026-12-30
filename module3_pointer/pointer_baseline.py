@@ -7,7 +7,7 @@ dot_positions = {}
 for number in range(1, 10):
     row = (number - 1) // 3
     column = (number - 1) % 3
-    dot_positions["dot_" + str(number)] = (0.1 + 0.4 * column, 0.1 + 0.4 * row)
+    dot_positions["dot_" + str(number)] = (0.15 + 0.35 * column, 0.15 + 0.35 * row)
 data["true_x"] = data["label"].map(lambda name: dot_positions[name][0])
 data["true_y"] = data["label"].map(lambda name: dot_positions[name][1])
 screen_width_cm = 29.44
